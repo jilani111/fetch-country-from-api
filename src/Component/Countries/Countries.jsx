@@ -6,7 +6,7 @@ function Counties() {
   const [countries, setCountries] = useState([]);
   const [markVisitedCoutries, setMarkVisitedCountry] = useState([]);
   useEffect(() => {
-    fetch("https://restcountries.com/v3.1/independent")
+    fetch("https://studies.cs.helsinki.fi/restcountries/api/all")
       .then((res) => res.json())
       .then((data) => setCountries(data));
   }, []);
